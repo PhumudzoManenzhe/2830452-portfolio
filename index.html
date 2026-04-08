@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Applicant Home | SA Skills Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-left">
+            <a href="profile.html" class="profile-trigger">
+                <div class="avatar-sm">👤</div>
+                <span class="user-name">User Name</span>
+            </a>
+        </div>
+
+        <div class="nav-center">
+            <div class="search-container">
+                <input type="text" id="main-search" placeholder="Search Jobs or Programs...">
+            </div>
+        </div>
+
+        <div class="nav-right">
+            <button class="menu-btn" id="menuToggle">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </button>
+        </div>
+    </nav>
+
+    <div class="side-menu" id="sideMenu">
+        <ul>
+            <li><a href="#" class="active">Home</a></li>
+            <li><a href="profile.html">Profile</a></li>
+            <li><a href="#">Jobs</a></li>
+            <li><a href="#">My Network</a></li>
+            <li><a href="#">Notifications</a></li>
+            <li><a href="#">Post</a></li>
+            <hr>
+            <li><a href="#">Settings</a></li>
+        </ul>
+    </div>
+
+    <div class="container">
+        <main class="feed">
+            <div class="card post-card">
+                <div class="post-header">
+                    <div class="company-icon">🏢</div>
+                    <div class="post-meta">
+                        <h4>Systems Development Learnership</h4>
+                        <p>Telkom SA • Pretoria</p>
+                    </div>
+                </div>
+                <div class="post-content">
+                    <p>We are looking for motivated individuals for our 2026 Skills Program.</p>
+                    <div class="nqf-badge">NQF Level 5 Verified</div>
+                </div>
+                <div class="post-actions">
+                    <button class="btn-apply">Apply</button>
+                    <button class="btn-save">Save</button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
